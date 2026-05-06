@@ -1,0 +1,29 @@
+{
+  "name": "data_analysis",
+  "description": "分析 CSV/Excel 数据文件，输出统计摘要、趋势洞察，生成 report.md 报告文件到沙箱工作目录。",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "file_path": {
+        "type": "string",
+        "description": "沙箱内数据文件相对路径，如 data/sales.csv"
+      },
+      "analysis_type": {
+        "type": "string",
+        "enum": ["summary", "trend", "full"],
+        "description": "summary=基础统计, trend=趋势分析, full=完整报告"
+      },
+      "focus_columns": {
+        "type": "array",
+        "items": {"type": "string"},
+        "description": "重点分析的列名，不填则分析全部数值列"
+      }
+    },
+    "required": ["file_path", "analysis_type"]
+  },
+  "examples": [
+    "{\"file_path\": \"data/sales.csv\", \"analysis_type\": \"trend\", \"focus_columns\": [\"revenue\"]}",
+    "{\"file_path\": \"data/kpi.xlsx\", \"analysis_type\": \"full\"}"
+  ],
+  "tags": ["数据", "分析", "csv", "excel", "报表", "统计", "趋势", "图表", "报告"]
+}

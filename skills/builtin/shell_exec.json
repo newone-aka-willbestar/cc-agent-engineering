@@ -1,0 +1,19 @@
+{
+  "name": "shell_exec",
+  "description": "在沙箱内执行 Shell 命令，适合文件操作、格式转换、系统探查等场景。",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "command": {
+        "type": "string",
+        "description": "要执行的 bash 命令"
+      }
+    },
+    "required": ["command"]
+  },
+  "examples": [
+    "{\"command\": \"ls -la data/\"}",
+    "{\"command\": \"wc -l data/sales.csv\"}"
+  ],
+  "tags": ["shell", "命令", "文件", "系统", "查看", "ls", "操作"]
+}
