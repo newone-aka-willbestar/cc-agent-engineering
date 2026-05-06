@@ -6,7 +6,8 @@
       "Bash(python -c ' *)",
       "Bash(py -3 -c \"import ast; ast.parse\\(open\\('knowledge_pipeline/claude_client.py', encoding='utf-8'\\).read\\(\\)\\); print\\('ok'\\)\")",
       "Bash(py -3 -c 'import ast; ast.parse\\(open\\('\\\\''__TRACKED_VAR__'\\\\'', encoding='\\\\''utf-8'\\\\''\\).read\\(\\)\\); print\\('\\\\''OK: __TRACKED_VAR__'\\\\''\\)')",
-      "Bash(py -3 -c \"import anthropic; print\\('anthropic version:', anthropic.__version__\\)\")"
+      "Bash(py -3 -c \"import anthropic; print\\('anthropic version:', anthropic.__version__\\)\")",
+      "Bash(py -3 -c ' *)"
     ]
   }
 }
